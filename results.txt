@@ -1,0 +1,17 @@
+B1-B3: both local readouts, commutation, PT unitaries and both absolute-value tests passed
+PT(product): rank 16, nonzero singular value 2, trace norm 32
+B4-B5: Bell basis, sign multiplicities {(0, 0): 30, (0, 1): 10, (1, 0): 18, (1, 1): 6} and all 16 one-block k=1 encoder pairs passed
+Eq. 12: row/column/intersection cancellation passed
+A1-A2: symbolic determinants 0 and 4d, both operator decompositions passed
+A3: n=27 ell=18 truncation error bound 0.000184599
+A3: n=125 ell=66 truncation error bound 4.97574e-06
+A3: n=1000 ell=433 truncation error bound 4.5146e-11
+A6 and B7: exponents and (7/8)^32 < 2^-6 passed
+Deterministic B7 instance: k=1 theta=1/4 m=128 minimum shared sites=56
+Deterministic B7 instance: k=2 theta=1/4 m=256 minimum shared sites=70
+theta=1/10 k=8 m=2560 U=6.521284 guaranteed loss >= 1.478716 bits
+theta=1/10 k=16 m=5120 U=12.438908 guaranteed loss >= 3.561092 bits
+theta=1/10 k=32 m=10240 U=24.290727 guaranteed loss >= 7.709273 bits
+theta=1/10 k=64 m=20480 U=47.994431 guaranteed loss >= 16.005569 bits
+theta=1/10 k=128 m=40960 U=95.401838 guaranteed loss >= 32.598162 bits
+A3: exact signed compression at n=3, ell=1 passed, b = 20/27
